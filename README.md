@@ -1,6 +1,7 @@
 # hpotech-email-assets
 
-Public image assets for HPO.TECH email signatures (logo, card background, certifications strip). Images only.
+Public image assets for HPO.TECH email signatures (logo, card background, certifications strip). Images, plus the two signature pages below.
 
 - `v5/` — current signature images (December 2026: certifications strip adds the Indonesian Ministry of Health, Kemenkes).
 - `v4/` — previous folder; `certs-full.png` was updated in place to the v5 strip so signatures already installed with v4 links show it too.
+- `v5/semnatura-office.html`, `v5/semnatura-alex.html` — the signature as a page, to open on a phone or computer, copy and paste into Gmail web or iPhone Mail signature settings (not indexed).
